@@ -11,7 +11,17 @@
     "url": "git+https://github.com/TranscriptDock/transcriptdock-mcp.git"
   },
   "bugs": "https://github.com/TranscriptDock/transcriptdock-mcp/issues",
-  "keywords": ["mcp", "model-context-protocol", "transcript", "youtube", "tiktok", "instagram", "subtitles", "claude", "cursor"],
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "transcript",
+    "youtube",
+    "tiktok",
+    "instagram",
+    "subtitles",
+    "claude",
+    "cursor"
+  ],
   "bin": {
     "transcriptdock-mcp": "dist/index.js"
   },
@@ -26,8 +36,8 @@
     "prepublishOnly": "tsc && node --import tsx --test test/*.test.ts"
   },
   "dependencies": {
-    "@modelcontextprotocol/sdk": "1.30.0",
-    "zod": "4.6.2"
+    "@modelcontextprotocol/sdk": "1.32.2",
+    "zod": "4.6.7"
   },
   "devDependencies": {
     "@types/node": "22.20.2",
