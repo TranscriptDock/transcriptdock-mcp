@@ -1,5 +1,7 @@
 # TranscriptDock MCP server
 
+[![TranscriptDock/transcriptdock-mcp MCP server](https://glama.ai/mcp/servers/TranscriptDock/transcriptdock-mcp/badges/score.svg)](https://glama.ai/mcp/servers/TranscriptDock/transcriptdock-mcp)
+
 An MCP server that wraps the TranscriptDock public API, so Claude, Cursor and other agents can submit transcription jobs and read back transcripts without you leaving the chat.
 
 It only calls the public `/v1` API ([API reference](https://www.transcriptdock.com/docs/api-reference)). The hosted server signs you in with OAuth; the local one needs a TranscriptDock API key (`td_live_...`).
